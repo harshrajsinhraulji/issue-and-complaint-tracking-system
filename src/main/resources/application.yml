@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: complaint-system
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/complaint_system_db
+    username: complaint_admin
+    password: admin123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      # Validates that the schema matches the entities without modifying the DB
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: true
+
+server:
+  port: 8080
